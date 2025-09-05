@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "38342323694",
+    "project_id": "mtqmn-ibadahku",
+    "storage_bucket": "mtqmn-ibadahku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38342323694:android:167ac8151cf959742832ff",
+        "android_client_info": {
+          "package_name": "com.mtqmndualima.ibadahku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu6LmSYxc2jImOMkGDlj0UuduAn2D4FoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38342323694:android:ce51650d34a419352832ff",
+        "android_client_info": {
+          "package_name": "com.mycompany.mtqmnibadahku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu6LmSYxc2jImOMkGDlj0UuduAn2D4FoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
